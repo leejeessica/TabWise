@@ -1,4 +1,4 @@
-# Bill Splitter
+# TABWISE
 
 A Python command-line tool that splits shared expenses (dinner, Uber, etc.) among friends. Users enter participants, items, prices, tax, and tip, and specify who shared each item. The program prints and saves a final breakdown showing what each person owes, with tax and tip allocated proportionally to what they ordered.
 
